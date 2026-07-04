@@ -1,0 +1,72 @@
+
+
+
+@media (min-width:300px) and (max-width:645px){
+ #banner {
+  padding: 0px 0px 0px;
+}}
+
+@media (min-width:300px) and (max-width:645px){
+  #banner .text h1 {letter-spacing: 25%;}
+}
+
+@media (min-width:300px) and (max-width:645px){
+ #about .abttxt p {
+    line-height: 90%;
+    font-size: 20px;
+}
+}
+
+@media (min-width:300px) and (max-width:645px){
+ .abovecards h2 {
+    font-size: 34px;
+    letter-spacing: 0.5%;
+    word-spacing: 5%;
+}}
+
+@media (min-width:300px) and (max-width:645px){
+  #featured .cardparent1 {
+   display: inline;
+  
+}}
+@media (min-width:300px) and (max-width:645px){
+ #why {
+   
+    border: 1cm solid wheat;
+    border-radius: 5%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+}
+@media (min-width:300px) and (max-width:645px){
+#why .whytxt h4 {
+   
+    font-weight: 900;
+    font-size: 32px;}}
+
+@media (min-width:300px) and (max-width:645px){
+  .abovereview h3 {
+    font-size: 38px;
+    letter-spacing: 0.75%;}}
+
+@media (min-width:300px) and (max-width:645px){
+#review .flexcards {
+    display: inline;}}
+
+@media (min-width:300px) and (max-width:645px){
+ #review .card-body {max-width: 350px;}}
+
+@media (min-width:300px) and (max-width:645px){
+ #review .flexcards {padding: 0px;
+}}
+
+
+@media (min-width:300px) and (max-width:645px){
+#footer {display: block;
+    object-fit: scale-down;
+   padding: 50px;
+   line-height: 5px;
+}}
+@media (min-width:300px) and (max-width:645px){
+#footer .foursec {display: block;
+}}

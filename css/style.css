@@ -1,0 +1,142 @@
+body{font-family: "Puritan", sans-serif;}
+.container{max-width: 1400px;
+line-height: 20px;}
+header .navbar{background: rgb(74, 55, 29);
+padding: 20px 0px;}
+header .navbar .nav-link{color: white;
+font-size: 25px;}
+header .fdlogo img{width: 50px;
+height: 50px;
+display: flex;
+align-self: flex-start;}
+header .reservebtn{margin-left: 20px;
+background: orange;
+border: 0cqmin;
+padding: 10px;
+color: beige;
+font-size: 20px;
+margin-right: 10px;}
+button:hover{background: wheat;
+color: black;}
+/* banner */
+#banner{background: url(../assets/banner3.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+padding:80px 20px 10px }
+#banner .text{color: rgb(255, 255, 255);
+align-content: space-around;}
+#banner .text h1{background: none;
+text-align: center;
+font-size: 48px;
+font-weight: bolder;
+font-style: oblique;
+letter-spacing: 75%;
+word-spacing: 50%;}
+#banner .text h5{
+text-align: center;
+font-size: 30px;
+font-weight: 600;
+font-style: oblique;
+word-spacing: 60%;
+padding-bottom: 50px;}
+
+/* about///////// */
+#about{margin: 50px 0px 50px;}
+#about .row{background:rgb(203, 203, 199) ;}
+#about img.left{width: 100%;}
+#about .abttxt{background: rgba(255, 165, 0, 0.3);
+width: 100%;
+height: 100%;
+text-align: center;
+padding: 10px 80px;}
+#about .abttxt p{
+line-height: 150%;
+font-size: 30px;}
+#about .abttxt h2{
+line-height: 150%;
+font-size: 48px;}
+/* ///////cards///// */
+.abovecards h2{text-align: center;
+font-size: 48px;
+font-weight: bolder;
+font-style: oblique;
+letter-spacing: 75%;
+word-spacing: 50%;
+background: coral;}
+.abovecards h3{text-align: center;
+font-size: 48px;
+font-weight: bolder;
+font-style: oblique;
+letter-spacing: 75%;
+word-spacing: 50%;
+background: rgb(66, 38, 27);
+color: aliceblue;}
+#featured .cardparent1{display: flex;
+gap: 250px;
+margin-bottom: 70px;
+background: rgb(243, 243, 237);}
+#featured .cardparent2{display: flex;}
+/* ///////////why///////// */
+#why{background-color: bisque;
+    border: 1in solid wheat;
+    border-radius: 20%;
+margin-bottom: 50px;}
+#why .whymid{width: 100%;
+height: 100%;}
+#why .whytxt{padding-top: 50px;}
+#why .whytxt h4{color: brown;
+font-weight: 900;
+font-size: 70px;
+padding-top: 30px;}
+#why .whytxt p{color: black;
+    font-size: 30px;
+    line-height: normal;
+padding-bottom: 50px;}
+/* ///////////review cards/////// */
+#review .flexcards{display: flex;
+   gap: 26px;
+   background: rgba(255, 165, 0, 0.3);
+   padding: 15px;
+margin-bottom: 50px;}
+   #review{margin: 0 auto;} 
+   .abovereview h3{text-align: center;
+font-size: 48px;
+font-weight: bolder;
+font-style: oblique;
+letter-spacing: 75%;
+word-spacing: 50%;
+color: aliceblue;
+background: rgb(63, 36, 30);}
+#review .card-title{color: orange;
+font-size: 26px;
+font-weight: 600;}
+  
+#review .card-text{color: rgb(0, 0, 0);
+font-size: 15px;}
+
+/* /////////FOOOOTEER/////// */
+#footer{background:  rgb(74, 55, 29);
+color: aliceblue;
+line-height: 500px;
+padding-bottom: 10px;
+display: flex;
+justify-content: space-around;}
+#footer img{height: 100px;
+ padding: 5px 20px;
+ margin-top: 50px;
+position: relative;}
+#footer .name h3{margin: 90px;
+text-transform: uppercase;}
+#footer .foursec{display:flex;
+padding-top: 20px;
+gap: 100px;
+margin: 0 auto;
+justify-content: center;}
+#footer .row h3{color: rgb(236, 142, 3);}
+#footer .rowsm h3{color: rgb(236, 142, 3)}
+#footer .rowsm a{display: flex;}
+.footerend{background: gray;
+ text-align: center;
+margin-bottom: 150px;}
+/* ///////////////////// */
